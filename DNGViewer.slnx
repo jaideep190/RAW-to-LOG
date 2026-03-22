@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DNGViewer/DNGViewer.vcxproj" Id="4a867ab4-4b89-4243-aef4-d466b0838bfb" />
+</Solution>

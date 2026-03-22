@@ -1,0 +1,2 @@
+#include "resource.h"
+IDI_DNGVIEWER ICON "D:\\MyDesktopSoftwares\\DNGViewer\\DNGViewer\\icon.ico"

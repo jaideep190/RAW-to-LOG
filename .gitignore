@@ -1,0 +1,33 @@
+x64/
+Debug/
+Release/
+.vs/
+*.user
+*.suo
+*.aps
+ipch/
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+
+# Build output dirs
+out/
+build/
+bin/
+
+# VS generated
+*.ncb
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# Compiled resources
+*.res
+
+# vcpkg
+vcpkg_installed/
